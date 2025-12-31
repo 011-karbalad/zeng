@@ -1,0 +1,308 @@
+{
+  "nav": {
+    "home": "خانه",
+    "games": "بازی‌ها",
+    "catalog": "کاتالوگ",
+    "freeLearning": "آموزش رایگان",
+    "login": "ورود",
+    "levelTest": "تعیین سطح",
+    "dashboard": "داشبورد",
+    "courses": "دوره‌های من",
+    "achievements": "دستاوردها",
+    "profile": "پروفایل",
+    "settings": "تنظیمات",
+    "logout": "خروج"
+  },
+  "hero": {
+    "badge": "آخرین ایستگاه، قبل از پرواز...",
+    "title1": "یادگیری هوشمند با",
+    "title2": "انگلیش زنیکس",
+    "description": "آموزش‌های مدرن، بازی‌های تعاملی و متد اختصاصی برای کسانی که می‌خواهند انگلیسی را در سریع‌ترین زمان زندگی کنند.",
+    "ctaPrimary": "مشاوره و تعیین سطح رایگان",
+    "ctaSecondary": "مشاهده کاتالوگ",
+    "smartMethod": "آخرین متد یادگیری هوشمند",
+    "experience": "تجربه‌ای فراتر از یک کلاس ساده. با سیستم مدیریت یادگیری زنیکس، مسیر رشد خود را لحظه به لحظه رصد کنید.",
+    "startNow": "ورود",
+    "viewDemo": "ثبت نام",
+    "currentLevel": "پیشرفت سطح فعلی",
+    "classBooked": "جلسه فردا رزرو شد",
+    "stats": {
+      "students": "+۵۰۰ زبان‌آموز",
+      "studentsDesc": "در حال یادگیری فعال",
+      "hours": "بیش از ۵۰۰۰ ساعت آموزش ویدئویی",
+      "hoursDesc": "محتوای کاملاً اختصاصی زنیکس"
+    }
+  },
+  "learningPaths": {
+    "title": "مسیرهای آموزشی",
+    "description": "از سطح مبتدی تا تسلط حرفه‌ای با ساختار استاندارد CEFR",
+    "viewAll": "مشاهده همه مسیرها",
+    "levels": {
+      "A1": {
+        "title": "مبتدی",
+        "subtitle": "Beginner",
+        "lessons": "24 درس",
+        "duration": "12 هفته"
+      },
+      "A2": {
+        "title": "پیش‌مبتدی",
+        "subtitle": "Pre-Int",
+        "lessons": "32 درس",
+        "duration": "16 هفته"
+      },
+      "B1": {
+        "title": "متوسط",
+        "subtitle": "Intermediate",
+        "lessons": "40 درس",
+        "duration": "20 هفته"
+      },
+      "B2": {
+        "title": "فوق‌متوسط",
+        "subtitle": "Upper-Int",
+        "lessons": "48 درس",
+        "duration": "24 هفته"
+      }
+    }
+  },
+  "dashboard": {
+    "greeting": "سلام، جاوید 👋",
+    "subtitle": "امروز زمان فوق‌العاده‌ای برای یادگیریه. به مسیرت ادامه بده!",
+    "studyTime": "زمان مطالعه",
+    "completedLessons": "درس‌های تمام شده",
+    "newWords": "لغات جدید",
+    "experiencePoints": "امتیاز تجربه",
+    "continueLearning": "ادامه یادگیری",
+    "weeklySchedule": "برنامه هفتگی",
+    "continueWatching": "ادامه تماشا",
+    "level": "سطح {level}",
+    "lesson": "درس {current} از {total}",
+    "minutesLeft": "{minutes} دقیقه باقی‌مانده"
+  },
+  "courses": {
+    "title": "کشف دوره‌های جدید",
+    "subtitle": "بهترین مسیر را برای ارتقای مهارت‌های خود انتخاب کنید.",
+    "search": "جستجو در دوره‌ها...",
+    "filter": "فیلتر",
+    "allCourses": "همه دوره‌ها",
+    "grammar": "گرامر",
+    "conversation": "مکالمه",
+    "ielts": "آیلتس",
+    "business": "بیزینس",
+    "level": "سطح {level}",
+    "lessons": "{count} درس",
+    "duration": "{hours} ساعت",
+    "instructor": "استاد {name}",
+    "rating": "{rating}",
+    "carouselTitle": "فهرست آموزش ها"
+  },
+  "achievements": {
+    "title": "دستاوردها و مدال‌ها",
+    "subtitle": "پیشرفت خود را مشاهده کنید و دستاوردهای جدید را باز کنید.",
+    "earned": "دستاوردهای کسب شده",
+    "totalScore": "امتیاز کل",
+    "rank": "رتبه",
+    "weeklyGrowth": "رشد هفتگی",
+    "overallProgress": "پیشرفت کلی",
+    "achieved": "از {total} دستاورد کسب شده",
+    "allAchievements": "همه دستاوردها",
+    "earnedOn": "کسب شده در {date}",
+    "progress": "پیشرفت"
+  },
+  "profile": {
+    "title": "تنظیمات حساب کاربری",
+    "subtitle": "اطلاعات شخصی و اولویت‌های یادگیری خود را مدیریت کنید.",
+    "saveChanges": "ذخیره تغییرات",
+    "personalInfo": "اطلاعات شخصی",
+    "notifications": "اعلان‌ها",
+    "security": "امنیت",
+    "learningSettings": "تنظیمات یادگیری",
+    "basicInfo": "اطلاعات پایه",
+    "fullName": "نام کامل",
+    "email": "ایمیل",
+    "phone": "شماره تماس",
+    "location": "موقعیت"
+  },
+  "settings": {
+    "title": "تنظیمات",
+    "subtitle": "تنظیمات حساب کاربری و اولویت‌های خود را مدیریت کنید.",
+    "notifications": "اعلان‌ها",
+    "emailNotifications": "اعلان‌های ایمیل",
+    "emailNotificationsDesc": "دریافت اعلان‌ها از طریق ایمیل",
+    "studyReminder": "یادآوری مطالعه",
+    "studyReminderDesc": "یادآوری روزانه برای مطالعه",
+    "progressNotifications": "اعلان‌های پیشرفت",
+    "progressNotificationsDesc": "اعلان هنگام کسب دستاورد جدید",
+    "classNotifications": "اعلان‌های کلاس",
+    "classNotificationsDesc": "یادآوری برای کلاس‌های برنامه‌ریزی شده",
+    "appearance": "ظاهر",
+    "darkMode": "حالت تاریک",
+    "darkModeDesc": "استفاده از تم تاریک",
+    "largeFont": "فونت بزرگ",
+    "largeFontDesc": "افزایش اندازه فونت",
+    "language": "زبان و منطقه",
+    "uiLanguage": "زبان رابط کاربری",
+    "timezone": "منطقه زمانی",
+    "privacy": "حریم خصوصی و امنیت",
+    "publicProfile": "نمایش پروفایل عمومی",
+    "publicProfileDesc": "اجازه دهید دیگران پروفایل شما را ببینند",
+    "showProgress": "نمایش پیشرفت",
+    "showProgressDesc": "نمایش پیشرفت شما در جدول رده‌بندی",
+    "changePassword": "تغییر رمز عبور",
+    "dataManagement": "مدیریت داده",
+    "downloadData": "دانلود داده‌های من",
+    "deleteAccount": "حذف حساب کاربری",
+    "cancel": "لغو",
+    "save": "ذخیره تغییرات"
+  },
+  "levelTest": {
+    "step": "گام {current} از {total}",
+    "completed": "آزمون به پایان رسید!",
+    "correctAnswers": "شما {score} از {total} سوال را به درستی پاسخ دادید",
+    "suggestedLevel": "سطح پیشنهادی شما",
+    "congrats": "تبریک! شما آماده دوره‌های پیشرفته هستید.",
+    "beginner": "شروع کنید با دوره‌های مبتدی و پایه‌ای.",
+    "viewCourses": "مشاهده دوره‌ها",
+    "goToDashboard": "رفتن به داشبورد"
+  },
+  "auth": {
+    "welcome": "خوش آمدید",
+    "subtitle": "برای ورود به پنل یادگیری، اطلاعات خود را وارد کنید.",
+    "emailOrUsername": "ایمیل یا نام کاربری",
+    "password": "رمز عبور",
+    "forgotPassword": "فراموشی رمز عبور؟",
+    "login": "ورود به حساب کاربری",
+    "phoneSubtitle": "شماره تلفن خود را وارد کنید تا کد تأیید برای شما ارسال شود.",
+    "phone": "شماره تلفن",
+    "invalidPhone": "فرمت شماره تلفن نامعتبر است. لطفاً یک شماره معتبر با فرمت «09XXXXXXXXX» وارد کنید.",
+    "sendCode": "ارسال کد تأیید",
+    "orContinue": "یا ادامه با",
+    "noAccount": "حساب کاربری ندارید؟",
+    "signup": "ثبت‌نام در زنیکس",
+    "backToHome": "بازگشت به خانه",
+    "registerTitle": "ایجاد حساب کاربری",
+    "registerSubtitle": "ثبت‌نام کنید تا سفر یادگیری خود را آغاز کنید",
+    "register": "ثبت‌نام",
+    "fullName": "نام کامل",
+    "fullNamePlaceholder": "علی احمدی",
+    "fullNameRequired": "نام کامل الزامی است",
+    "email": "ایمیل",
+    "emailRequired": "ایمیل الزامی است",
+    "invalidEmail": "فرمت ایمیل نامعتبر است",
+    "phonePlaceholder": "9123456789",
+    "phoneRequired": "شماره تلفن الزامی است",
+    "passwordPlaceholder": "••••••••",
+    "passwordRequired": "رمز عبور الزامی است",
+    "passwordMinLength": "رمز عبور باید حداقل ۶ کاراکتر باشد",
+    "confirmPassword": "تأیید رمز عبور",
+    "confirmPasswordPlaceholder": "••••••••",
+    "confirmPasswordRequired": "لطفاً رمز عبور خود را تأیید کنید",
+    "passwordsNotMatch": "رمزهای عبور مطابقت ندارند",
+    "alreadyHaveAccount": "قبلاً حساب کاربری دارید؟",
+
+    "phoneStepTitle": "شروع ثبت‌نام با شماره موبایل",
+    "otpStepTitle": "کد تأیید را وارد کنید",
+    "infoStepTitle": "تکمیل اطلاعات کاربری",
+    "phoneIranSubtitle": "شماره موبایل ایران خود را وارد کنید تا کد تأیید برای شما ارسال شود.",
+    "otpStepSubtitle": "کد تأیید برای شما ارسال شده است. در نسخه دمو می‌توانید هر کد ۴ تا ۶ رقمی وارد کنید.",
+    "infoStepSubtitle": "برای شخصی‌سازی مسیر یادگیری، چند اطلاعات ساده از شما می‌خواهیم.",
+    "phoneIranHint": "فقط شماره‌های موبایل ایران با فرمت 9XXXXXXXXX (بدون 0) پذیرفته می‌شود.",
+
+    "verificationCode": "کد تأیید",
+    "codeRequired": "وارد کردن کد تأیید الزامی است.",
+    "invalidCode": "فرمت کد تأیید نامعتبر است.",
+    "otpDemoHint": "در نسخه دمو می‌توانید هر کد عددی ۴ تا ۶ رقمی را وارد کنید.",
+    "changePhone": "تغییر شماره",
+    "continue": "ادامه",
+
+    "firstName": "نام",
+    "lastName": "نام خانوادگی",
+    "age": "سن",
+    "job": "شغل",
+    "firstNameRequired": "نام الزامی است.",
+    "lastNameRequired": "نام خانوادگی الزامی است.",
+    "ageRequired": "سن الزامی است.",
+    "invalidAge": "سن وارد شده نامعتبر است.",
+    "jobRequired": "شغل الزامی است."
+  },
+  "games": {
+    "badge": "Entertainment",
+    "title": "EnglishZenix",
+    "titleHighlight": "GAMES",
+    "description": "یادگیری زبان نباید خسته‌کننده باشد! با بازی‌های اختصاصی ما، لغات و گرامر را در محیطی رقابتی و جذاب تجربه کنید.",
+    "cta": "ورود به دنیای بازی",
+    "list": {
+      "wordDash": {
+        "title": "Word Dash",
+        "desc": "سرعت عمل در انتخاب کلمات مناسب"
+      },
+      "grammarQuest": {
+        "title": "Grammar Quest",
+        "desc": "ماجراجویی در دنیای ساختارهای پیچیده"
+      },
+      "matchWords": {
+        "title": "Match the Words",
+        "desc": "اتصال کلمات انگلیسی با ترجمه فارسی"
+      }
+    },
+    "startChallenge": "شروع چالش"
+  },
+  "catalog": {
+    "title1": "کاتالوگ دوره‌ها و",
+    "title2": "آموزش‌های رایگان",
+    "description": "با دریافت کاتالوگ جامع ۱۴۰۴، نقشه راه اختصاصی خود را برای تسلط به زبان انگلیسی در کمترین زمان ممکن پیدا کنید.",
+    "items": {
+      "downloadCatalog": {
+        "title": "دانلود کاتالوگ جامع زنیکس",
+        "desc": "تمام جزییات دوره‌ها و متد آموزشی در یک فایل PDF"
+      },
+      "freeResources": {
+        "title": "لیست آموزش‌های رایگان",
+        "desc": "دسترسی فوری به ۱۰۰+ مقاله و ویدئو آموزشی بدون هزینه"
+      },
+      "consultation": {
+        "title": "درخواست مشاوره تلفنی",
+        "desc": "صحبت مستقیم با اساتید برای انتخاب بهترین مسیر"
+      }
+    }
+  },
+  "freeLearning": {
+    "badge": "Register Now",
+    "title": "دریافت پکیج آموزش رایگان",
+    "description": "اطلاعات خود را وارد کنید تا لینک دانلود و مشاوره رایگان برای شما ارسال شود.",
+    "form": {
+      "name": "نام و نام خانوادگی",
+      "phone": "شماره تماس (جهت مشاوره)",
+      "submit": "تایید و دریافت هدیه",
+      "privacy": "تمامی اطلاعات شما نزد زنیکس محفوظ است."
+    }
+  },
+  "footer": {
+    "description": "انگلیش زنیکس آخرین ایستگاه شما برای تسلط واقعی به زبان انگلیسی است. ما با ترکیب تکنولوژی و هنر آموزش، یادگیری را برای شما لذت‌بخش کردیم.",
+    "motto": "آخرین ایستگاه، قبل از پرواز...",
+    "explore": "Explore",
+    "support": "Support",
+    "contact": "Contact Info",
+    "links": {
+      "home": "خانه",
+      "games": "EnglishZenix GAMES",
+      "catalog": "کاتالوگ دوره‌ها",
+      "levelTest": "تعیین سطح آنلاین",
+      "privacy": "حریم خصوصی",
+      "terms": "قوانین و مقررات",
+      "faq": "سوالات متداول",
+      "contactUs": "ارتباط با ما"
+    },
+    "contactInfo": {
+      "address": "ارومیه - چهاراه درستکار",
+      "phone": "۰۲۱-۲۸۴۲۸۲۰۹",
+      "email": "info@englishzenix.ir"
+    },
+    "copyright": "تمامی حقوق محفوظ است."
+  },
+  "common": {
+    "search": "جستجوی درس، کلمه یا ویدئو...",
+    "loading": "در حال بارگذاری...",
+    "error": "خطا",
+    "retry": "تلاش مجدد"
+  }
+}

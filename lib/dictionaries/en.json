@@ -1,0 +1,308 @@
+{
+  "nav": {
+    "home": "Home",
+    "games": "Games",
+    "catalog": "Catalog",
+    "freeLearning": "Free Learning",
+    "login": "Login",
+    "levelTest": "Level Test",
+    "dashboard": "Dashboard",
+    "courses": "My Courses",
+    "achievements": "Achievements",
+    "profile": "Profile",
+    "settings": "Settings",
+    "logout": "Logout"
+  },
+  "hero": {
+    "badge": "Last station, before flight...",
+    "title1": "Fly with", 
+    "title2": "EnglishZenix",
+    "description": "Modern teaching methods, interactive games, and our exclusive approach for those who want to master English in the shortest time possible.",
+    "ctaPrimary": "Free Consultation & Level Test",
+    "ctaSecondary": "View Catalog",
+    "smartMethod": "Latest Smart Learning Method",
+    "experience": "An experience beyond a simple class. With Zenix's learning management system, track your growth moment by moment.",
+    "startNow": "Login",
+    "viewDemo": "Register Now",
+    "currentLevel": "Current Level",
+    "classBooked": "Class booked for tomorrow",
+    "stats": {
+      "students": "+500 Students",
+      "studentsDesc": "Actively Learning",
+      "hours": "Over 5000 Hours of Video Training",
+      "hoursDesc": "Exclusively Produced by Zenix"
+    }
+  },
+  "learningPaths": {
+    "title": "Learning Paths",
+    "description": "From beginner to professional mastery with standard CEFR structure",
+    "viewAll": "View All Paths",
+    "levels": {
+      "A1": {
+        "title": "Beginner",
+        "subtitle": "Beginner",
+        "lessons": "24 lessons",
+        "duration": "12 weeks"
+      },
+      "A2": {
+        "title": "Pre-Intermediate",
+        "subtitle": "Pre-Int",
+        "lessons": "32 lessons",
+        "duration": "16 weeks"
+      },
+      "B1": {
+        "title": "Intermediate",
+        "subtitle": "Intermediate",
+        "lessons": "40 lessons",
+        "duration": "20 weeks"
+      },
+      "B2": {
+        "title": "Upper-Intermediate",
+        "subtitle": "Upper-Int",
+        "lessons": "48 lessons",
+        "duration": "24 weeks"
+      }
+    }
+  },
+  "dashboard": {
+    "greeting": "Hello, Javid 👋",
+    "subtitle": "Today is a great time for learning. Keep going!",
+    "studyTime": "Study Time",
+    "completedLessons": "Completed Lessons",
+    "newWords": "New Words",
+    "experiencePoints": "Experience Points",
+    "continueLearning": "Continue Learning",
+    "weeklySchedule": "Weekly Schedule",
+    "continueWatching": "Continue Watching",
+    "level": "Level {level}",
+    "lesson": "Lesson {current} of {total}",
+    "minutesLeft": "{minutes} minutes left"
+  },
+  "courses": {
+    "title": "Discover New Courses",
+    "subtitle": "Choose the best path to enhance your skills.",
+    "search": "Search courses...",
+    "filter": "Filter",
+    "allCourses": "All Courses",
+    "grammar": "Grammar",
+    "conversation": "Conversation",
+    "ielts": "IELTS",
+    "business": "Business",
+    "level": "Level {level}",
+    "lessons": "{count} lessons",
+    "duration": "{hours} hours",
+    "instructor": "Instructor {name}",
+    "rating": "{rating}",
+    "carouselTitle": "Course List"
+  },
+  "achievements": {
+    "title": "Achievements & Medals",
+    "subtitle": "View your progress and unlock new achievements.",
+    "earned": "Achievements Earned",
+    "totalScore": "Total Score",
+    "rank": "Rank",
+    "weeklyGrowth": "Weekly Growth",
+    "overallProgress": "Overall Progress",
+    "achieved": "of {total} achievements earned",
+    "allAchievements": "All Achievements",
+    "earnedOn": "Earned on {date}",
+    "progress": "Progress"
+  },
+  "profile": {
+    "title": "Account Settings",
+    "subtitle": "Manage your personal information and learning preferences.",
+    "saveChanges": "Save Changes",
+    "personalInfo": "Personal Information",
+    "notifications": "Notifications",
+    "security": "Security",
+    "learningSettings": "Learning Settings",
+    "basicInfo": "Basic Information",
+    "fullName": "Full Name",
+    "email": "Email",
+    "phone": "Phone Number",
+    "location": "Location"
+  },
+  "settings": {
+    "title": "Settings",
+    "subtitle": "Manage your account settings and preferences.",
+    "notifications": "Notifications",
+    "emailNotifications": "Email Notifications",
+    "emailNotificationsDesc": "Receive notifications via email",
+    "studyReminder": "Study Reminder",
+    "studyReminderDesc": "Daily reminder for studying",
+    "progressNotifications": "Progress Notifications",
+    "progressNotificationsDesc": "Notify when earning new achievements",
+    "classNotifications": "Class Notifications",
+    "classNotificationsDesc": "Reminder for scheduled classes",
+    "appearance": "Appearance",
+    "darkMode": "Dark Mode",
+    "darkModeDesc": "Use dark theme",
+    "largeFont": "Large Font",
+    "largeFontDesc": "Increase font size",
+    "language": "Language & Region",
+    "uiLanguage": "UI Language",
+    "timezone": "Time Zone",
+    "privacy": "Privacy & Security",
+    "publicProfile": "Public Profile",
+    "publicProfileDesc": "Allow others to see your profile",
+    "showProgress": "Show Progress",
+    "showProgressDesc": "Display your progress on leaderboard",
+    "changePassword": "Change Password",
+    "dataManagement": "Data Management",
+    "downloadData": "Download My Data",
+    "deleteAccount": "Delete Account",
+    "cancel": "Cancel",
+    "save": "Save Changes"
+  },
+  "levelTest": {
+    "step": "Step {current} of {total}",
+    "completed": "Test Completed!",
+    "correctAnswers": "You answered {score} out of {total} questions correctly",
+    "suggestedLevel": "Your Suggested Level",
+    "congrats": "Congratulations! You're ready for advanced courses.",
+    "beginner": "Start with beginner and basic courses.",
+    "viewCourses": "View Courses",
+    "goToDashboard": "Go to Dashboard"
+  },
+  "auth": {
+    "welcome": "Welcome",
+    "subtitle": "Enter your information to access the learning panel.",
+    "emailOrUsername": "Email or Username",
+    "password": "Password",
+    "forgotPassword": "Forgot Password?",
+    "phoneSubtitle": "Enter your phone number to receive a verification code.",
+    "phone": "Phone Number",
+    "invalidPhone": "Invalid phone number format. Please enter a valid phone number in the format of '09XXXXXXXXX'.",
+    "sendCode": "Send Verification Code",
+    "login": "Login to Account",
+    "orContinue": "Or continue with",
+    "noAccount": "Don't have an account?",
+    "signup": "Sign up for Zenix",
+    "backToHome": "Back to Home",
+    "registerTitle": "Create Account",
+    "registerSubtitle": "Sign up to start your learning journey",
+    "register": "Create Account",
+    "fullName": "Full Name",
+    "fullNamePlaceholder": "John Doe",
+    "fullNameRequired": "Full name is required",
+    "email": "Email",
+    "emailRequired": "Email is required",
+    "invalidEmail": "Invalid email format",
+    "phonePlaceholder": "9123456789",
+    "phoneRequired": "Phone number is required",
+    "passwordPlaceholder": "••••••••",
+    "passwordRequired": "Password is required",
+    "passwordMinLength": "Password must be at least 6 characters",
+    "confirmPassword": "Confirm Password",
+    "confirmPasswordPlaceholder": "••••••••",
+    "confirmPasswordRequired": "Please confirm your password",
+    "passwordsNotMatch": "Passwords do not match",
+    "alreadyHaveAccount": "Already have an account?",
+
+    "phoneStepTitle": "Start signup with your phone number",
+    "otpStepTitle": "Enter verification code",
+    "infoStepTitle": "Complete your profile",
+    "phoneIranSubtitle": "Enter your Iranian mobile number so we can send you a verification code.",
+    "otpStepSubtitle": "We sent a verification code to your phone. In this demo, you can enter any 4–6 digit code.",
+    "infoStepSubtitle": "Tell us a bit about yourself so we can personalize your learning journey.",
+    "phoneIranHint": "Only Iranian mobile numbers in the format 9XXXXXXXXX (without leading 0) are accepted.",
+
+    "verificationCode": "Verification Code",
+    "codeRequired": "Verification code is required.",
+    "invalidCode": "Invalid verification code format.",
+    "otpDemoHint": "In this demo, you can enter any 4–6 digit numeric code.",
+    "changePhone": "Change Phone",
+    "continue": "Continue",
+
+    "firstName": "First Name",
+    "lastName": "Last Name",
+    "age": "Age",
+    "job": "Job",
+    "firstNameRequired": "First name is required.",
+    "lastNameRequired": "Last name is required.",
+    "ageRequired": "Age is required.",
+    "invalidAge": "Invalid age.",
+    "jobRequired": "Job is required."
+  },
+  "games": {
+    "badge": "Entertainment",
+    "title": "EnglishZenix",
+    "titleHighlight": "GAMES",
+    "description": "Learning a language doesn't have to be boring! With our exclusive games, experience vocabulary and grammar in a competitive and engaging environment.",
+    "cta": "Enter the Gaming World",
+    "list": {
+      "wordDash": {
+        "title": "Word Dash",
+        "desc": "Speed up your word selection skills"
+      },
+      "grammarQuest": {
+        "title": "Grammar Quest",
+        "desc": "Adventure through complex structures"
+      },
+      "matchWords": {
+        "title": "Match the Words",
+        "desc": "Match English words with translations"
+      }
+    },
+    "startChallenge": "Start Challenge"
+  },
+  "catalog": {
+    "title1": "Course Catalog &",
+    "title2": "Free Learning Resources",
+    "description": "Download our comprehensive 2024 catalog to find your personalized roadmap to mastering English in the shortest time possible.",
+    "items": {
+      "downloadCatalog": {
+        "title": "Download Zenix Comprehensive Catalog",
+        "desc": "All course details and teaching methodology in one PDF file"
+      },
+      "freeResources": {
+        "title": "Free Learning Resources List",
+        "desc": "Instant access to 100+ free articles and training videos"
+      },
+      "consultation": {
+        "title": "Request Phone Consultation",
+        "desc": "Speak directly with instructors to choose the best path"
+      }
+    }
+  },
+  "freeLearning": {
+    "badge": "Register Now",
+    "title": "Get Free Learning Package",
+    "description": "Enter your information to receive the download link and free consultation.",
+    "form": {
+      "name": "Full Name",
+      "phone": "Phone Number (for consultation)",
+      "submit": "Confirm & Get Gift",
+      "privacy": "All your information is securely stored with Zenix."
+    }
+  },
+  "footer": {
+    "description": "EnglishZenix is your final destination for truly mastering English. By combining technology and the art of education, we've made learning enjoyable for you.",
+    "motto": "Last station, before flight...",
+    "explore": "Explore",
+    "support": "Support",
+    "contact": "Contact Info",
+    "links": {
+      "home": "Home",
+      "games": "EnglishZenix GAMES",
+      "catalog": "Course Catalog",
+      "levelTest": "Online Level Test",
+      "privacy": "Privacy Policy",
+      "terms": "Terms & Conditions",
+      "faq": "FAQ",
+      "contactUs": "Contact Us"
+    },
+    "contactInfo": {
+      "address": "Urmia - Dorostkar Crossroads",
+      "phone": "021-28428209",
+      "email": "info@englishzenix.ir"
+    },
+    "copyright": "All rights reserved."
+  },
+  "common": {
+    "search": "Search lesson, word or video...",
+    "loading": "Loading...",
+    "error": "Error",
+    "retry": "Retry"
+  }
+}
